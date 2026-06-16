@@ -1,0 +1,91 @@
+body {
+  background-color: lightblue;
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+main {
+  width: 100%;
+  max-width: 420px;
+  padding: 1rem;
+}
+
+footer {
+  width: 100%;
+}
+
+.profile-card {
+  background-color: white;
+  border: 1px solid #c8d7e0;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  display: block;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #eef6fb;
+}
+
+.profile-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0.35rem 0 0.15rem;
+}
+
+.profile-role {
+  font-size: 1rem;
+  color: #5b6b7f;
+  margin: 0 0 1rem;
+}
+
+header h1,
+main h2 {
+  margin: 0.75rem 0;
+}
+
+header h1 {
+  font-size: 3rem;
+}
+
+main h2 {
+  font-size: 2rem;
+}
+
+p {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  max-width: 100%;
+  margin: 0.75rem auto 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem auto 0;
+}
+
+ul li {
+  margin: 0.5rem 0;
+}
+
+ul li a {
+  color: #1d5a8a;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  text-decoration: underline;
+}
